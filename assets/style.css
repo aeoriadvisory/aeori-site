@@ -21,6 +21,8 @@ a { color: var(--aubergine); }
 .wm .cap { color: var(--ochre); }
 .wm--light { color: var(--paper); }
 .wm--sm { font-size: 1.9rem; }
+.logo { display: inline-block; line-height: 0; }
+.logo img { height: 56px; width: auto; display: block; }
 .wm--lg { font-size: clamp(3.4rem, 9vw, 6rem); }
 .wm-sub { display: block; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 0.42em; letter-spacing: 0.08em; margin-top: 0.35em; color: inherit; opacity: .9; }
 
