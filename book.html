@@ -50,7 +50,8 @@
     </blockquote>
     <style>
       .buy-label{margin:1.5rem 0 .6rem;font-weight:600}
-      .buy-row{display:flex;flex-wrap:wrap;gap:.75rem;margin:0 0 1rem}
+      .buy-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;max-width:30rem;margin:0 0 1rem}
+      .buy-row .btn{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;width:100%;padding:.5rem;text-align:center;line-height:1.25}
     </style>
     <h2>Where to buy it</h2>
     <p class="buy-label">Paperback</p>
