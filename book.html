@@ -49,32 +49,35 @@
       <p>Leash skills give you control on a walk, in a positive way. The same is possible for AI usage. Leash your AI, decide where it is and is not allowed to play. Where is it allowed to 'stop and sniff'? Your emails? Your work emails? If you're looking at using agents (AI that can go off and do tasks for you), do you know how to handle them?</p>
     </blockquote>
     <style>
-      .buy{display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-start;margin-top:1rem}
-      .buy-cover{flex:0 0 11rem;width:11rem}
+      main blockquote{margin:1.5rem 0;padding:1.25rem 1.5rem;background:#efe8da;border-left:3px solid #cd9142;font-family:"Libre Franklin",sans-serif;font-style:normal;font-size:.98rem;line-height:1.65}
+      main blockquote p{font-family:inherit;font-style:normal;margin:0 0 1rem}
+      main blockquote p:last-child{margin-bottom:0}
+      .buy{display:grid;grid-template-columns:11rem 1fr;grid-template-rows:auto 1fr auto 1fr;column-gap:1.5rem;row-gap:0;margin-top:1rem}
+      .buy-cover{grid-column:1;grid-row:2 / 5;width:11rem}
       .buy-cover img{display:block;width:100%;height:auto;box-shadow:0 2px 10px rgba(27,27,26,.25)}
-      .buy-links{flex:1 1 16rem}
-      .buy-label{margin:0 0 .6rem;font-weight:600}
-      .buy-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:0 0 1.25rem}
-      .buy-row .btn{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;width:100%;padding:.4rem;text-align:center;line-height:1.25;font-size:.85rem}
+      .buy-label{grid-column:2;margin:0 0 .6rem;font-weight:600}
+      .buy-label.l2{margin-top:1rem}
+      .l1{grid-row:1}.r1{grid-row:2}.l2{grid-row:3}.r2{grid-row:4}
+      .buy-row{grid-column:2;display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:0}
+      .buy-row .btn{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:3rem;padding:.4rem;text-align:center;line-height:1.25;font-size:.85rem}
+      @media (max-width:34rem){.buy{grid-template-columns:1fr;grid-template-rows:none}.buy-cover,.buy-label,.buy-row{grid-column:1;grid-row:auto}.buy-cover{margin-bottom:1.25rem}.buy-row .btn{min-height:4rem}}
     </style>
     <h2>Where to buy it</h2>
     <div class="buy">
       <div class="buy-cover">
         <img src="assets/the-big-yes-cover.jpg" alt="Cover of The BIG Yes!, true stories of intuition, courage and bold life choices, by Lonnee Rey and friends" width="800" height="1236">
       </div>
-      <div class="buy-links">
-        <p class="buy-label">Paperback</p>
-        <div class="buy-row">
-          <a class="btn btn--sm" href="https://tinyurl.com/TBYAmzon">Amazon</a>
-          <a class="btn btn--sm" href="https://tinyurl.com/TBYBarnesN">Barnes &amp; Noble</a>
-          <a class="btn btn--sm" href="https://tinyurl.com/TBYWalmrt">Walmart</a>
-        </div>
-        <p class="buy-label">Ebook ($5.99)</p>
-        <div class="buy-row">
-          <a class="btn btn--sm" href="https://tinyurl.com/TBYBookshop">Bookshop.org</a>
-          <a class="btn btn--sm" href="https://tinyurl.com/TBYKobo">Kobo</a>
-          <a class="btn btn--sm" href="https://tinyurl.com/TBYAppleBooks">Apple Books</a>
-        </div>
+      <p class="buy-label l1">Paperback</p>
+      <div class="buy-row r1">
+        <a class="btn btn--sm" href="https://tinyurl.com/TBYAmzon">Amazon</a>
+        <a class="btn btn--sm" href="https://tinyurl.com/TBYBarnesN">Barnes &amp; Noble</a>
+        <a class="btn btn--sm" href="https://tinyurl.com/TBYWalmrt">Walmart</a>
+      </div>
+      <p class="buy-label l2">Ebook ($5.99)</p>
+      <div class="buy-row r2">
+        <a class="btn btn--sm" href="https://tinyurl.com/TBYBookshop">Bookshop.org</a>
+        <a class="btn btn--sm" href="https://tinyurl.com/TBYKobo">Kobo</a>
+        <a class="btn btn--sm" href="https://tinyurl.com/TBYAppleBooks">Apple Books</a>
       </div>
     </div>
     <h2>Talk to me about it</h2>
